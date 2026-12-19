@@ -1,0 +1,13 @@
+Layer 1 complete:
+- Input: candidate_db/Master_Candidate_List_v1_filled.xlsx
+- Output: results/step_01_parse_master_candidate_list/genes.csv
+- Output: results/step_01_parse_master_candidate_list/gene_prior_table.csv
+- Genes: 86
+
+Layer 2 complete:
+- Output: data_processed_new/tcga_clinical_all.csv
+- Output: data_processed_new/tcga_mirna_all.csv
+- Output: data_processed_new/tcga_rna_all.csv
+- Clinical rows: 605
+- miRNA rows: 2247
+- RNA rows: 20502

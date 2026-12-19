@@ -1,0 +1,14 @@
+*.h5ad
+*.rds
+*.RData
+*.gz
+*.zip
+*.tar
+data/raw/
+.venv*/
+__pycache__/
+*.pyc
+.env
+*token*
+*.out
+*.err
